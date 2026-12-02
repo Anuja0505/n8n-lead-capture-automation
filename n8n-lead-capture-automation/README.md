@@ -6,6 +6,10 @@ An end-to-end lead management automation built with n8n that automatically recei
 
 The workflow is designed to reduce manual lead-processing work and handle both valid and invalid submissions automatically.
 
+## Note
+
+Note: The workflow JSON is not included in this repository because the automation uses connected credentials and environment-specific configuration.
+
 ## Problem
 
 Manually processing website leads can involve repetitive tasks such as:
